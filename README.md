@@ -3,7 +3,7 @@
 一款在精确 **8.0m × 8.0m** 海滨栈道微缩世界内运行的 Three.js 实时 3D 动态交互作品，支持桌面端与手机竖屏单指畅玩。
 
 ## 在线体验（手机 / 电脑直开）
-- **国内 / 微信秒开**：https://chuhaidog.com/pelican/
+- **Cloudflare 全球直链**：https://pelican-pier8.keepliu28.workers.dev/
 - **GitHub Pages**：https://keepliu28.github.io/pelican-bicycle-3d/
 
 ## 核心亮点
